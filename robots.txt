@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gulmira-massage.github.io/sitemap.xml
